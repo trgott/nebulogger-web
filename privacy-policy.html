@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>NebuLogger Privacy Policy</title>
+    <link rel="icon" href="icon.png" />
+    <style>
+      :root { color-scheme: light dark; }
+      body {
+        font-family: -apple-system, system-ui, "Segoe UI", sans-serif;
+        max-width: 720px;
+        margin: 40px auto;
+        padding: 0 20px 60px;
+        line-height: 1.6;
+        color: #1f2328;
+        background: #fff;
+      }
+      a { color: #c43d3d; }
+      @media (prefers-color-scheme: dark) {
+        body { color: #ececf1; background: #0b0b10; }
+        a { color: #e05252; }
+        .updated, .muted { color: #8b8b9e !important; }
+      }
+      h1 { font-size: 26px; margin-bottom: 4px; }
+      h2 { font-size: 17px; margin-top: 34px; }
+      .updated { color: #6b7280; font-size: 13px; margin-top: 0; }
+      .muted { color: #6b7280; }
+      ul { padding-left: 22px; }
+      li { margin: 6px 0; }
+    </style>
+  </head>
+  <body>
+    <p><a href="./">&larr; NebuLogger</a></p>
+    <h1>NebuLogger Privacy Policy</h1>
+    <p class="updated">Last updated: 27 November 2026</p>
+
+    <p>
+      NebuLogger is an iPhone and iPad app made by Gottsch Digital LLC ("we"). This page explains what the app
+      collects, why, and what you can do about it.
+    </p>
+
+    <h2>The short version</h2>
+    <ul>
+      <li>Your projects, nights and settings live on your device.</li>
+      <li>Your location never leaves your device, except to Apple Weather for the forecast.</li>
+      <li>We only receive data when you use an optional feature: AI, Pro sync, or a purchase.</li>
+      <li>We don't sell data, show ads or track you across apps.</li>
+    </ul>
+
+    <h2>What stays on your device</h2>
+    <p>
+      Projects, logged nights, goals, your telescope, your horizon and your observing location are stored only on
+      your device unless you turn on sync (below).
+    </p>
+    <p>
+      Your location is used on the device to work out when targets rise and set and to get the cloud forecast. The
+      forecast comes from Apple Weather (WeatherKit), which receives an approximate location from your device as part
+      of Apple's service. NebuLogger's servers never receive your location.
+    </p>
+
+    <h2>Your account</h2>
+    <p>
+      So that limits and purchases work, the app creates an anonymous account on our server (hosted by Supabase) the
+      first time you use AI or Pro. It has no name, email or password: just a random ID.
+    </p>
+    <p>
+      If you choose <strong>Sign in with Apple</strong>, Apple gives us a stable ID for you and, if you allow it, an
+      email address (often a private relay address). We use these only to sign you in on your other devices.
+    </p>
+
+    <h2>AI features (optional)</h2>
+    <p>
+      When you use an AI stack check, the app sends the stack image you pick, with its target, telescope and
+      exposure. When you ask for an AI night plan, it sends your targets, their clear-sky times and progress. This
+      goes to our server and on to Anthropic, which runs the AI (Claude). Your location is never sent. The app asks
+      before your first AI request.
+    </p>
+    <p>
+      We keep each answer on our server so asking the same thing again is free, and we count requests per account
+      per day to enforce a daily limit. Anthropic processes requests under its commercial terms and does not use them
+      to train its models.
+    </p>
+
+    <h2>Sync (Pro, optional)</h2>
+    <p>
+      If you sign in with Apple and have Pro, your projects, logged nights and observing settings (location,
+      telescope, horizon) are stored on our server so they appear on your other devices. Only you can read them.
+    </p>
+
+    <h2>Purchases</h2>
+    <p>
+      NebuLogger Pro is sold through the App Store. Apple handles payment; we never see your card. RevenueCat tells
+      us whether your account has an active subscription, using your account ID.
+    </p>
+
+    <h2>Who processes data for us</h2>
+    <ul>
+      <li>Supabase (database and server functions): accounts, AI requests, sync</li>
+      <li>Anthropic (Claude): AI stack checks and night plans</li>
+      <li>RevenueCat: subscription status</li>
+      <li>Apple: Sign in with Apple, App Store purchases, Apple Weather</li>
+    </ul>
+
+    <h2>How long we keep it</h2>
+    <p>
+      Account data, synced data, saved AI answers and daily AI request counts are kept until you delete your account.
+    </p>
+
+    <h2>Deleting your data</h2>
+    <p>
+      In the app: <strong>Settings &rarr; Account &rarr; Delete account</strong>. This permanently deletes your
+      account and everything stored with it on our server (synced projects, AI usage and saved answers). Data on your
+      device stays until you delete the app. Cancel a Pro subscription separately in your Apple ID settings.
+    </p>
+    <p>
+      Without signing in, deleting the app removes everything on your device; the anonymous account has nothing
+      linked to you. You can also email us to ask for any data to be deleted.
+    </p>
+
+    <h2>Children</h2>
+    <p>NebuLogger isn't directed at children under 13, and we don't knowingly collect their data.</p>
+
+    <h2>Changes</h2>
+    <p>If this policy changes, we'll update the date above and, for significant changes, say so in the app.</p>
+
+    <h2>Contact</h2>
+    <p>
+      Gottsch Digital LLC. Questions or requests:
+      <a href="mailto:trav-dev@outlook.com">trav-dev@outlook.com</a>
+    </p>
+  </body>
+</html>

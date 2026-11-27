@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>NebuLogger</title>
+    <meta name="description" content="A logbook and night planner for smart telescopes: Seestar, DWARF, Vespera, Origin and more." />
+    <link rel="icon" href="icon.png" />
+    <style>
+      :root {
+        color-scheme: dark;
+        --bg: #0b0b10;
+        --card: #16161f;
+        --border: #262633;
+        --text: #ececf1;
+        --dim: #8b8b9e;
+        --accent: #e05252;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: -apple-system, system-ui, "Segoe UI", sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.6;
+      }
+      main { max-width: 760px; margin: 0 auto; padding: 56px 20px 64px; }
+      header { display: flex; align-items: center; gap: 18px; }
+      header img { width: 84px; height: 84px; border-radius: 19px; }
+      h1 { font-size: 34px; margin: 0; letter-spacing: -0.01em; }
+      .tag { color: var(--dim); margin: 2px 0 0; font-size: 17px; }
+      .lead { font-size: 18px; margin: 32px 0 8px; }
+      .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-top: 24px; }
+      .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px; }
+      .card h2 { font-size: 16px; margin: 0 0 4px; }
+      .card p { margin: 0; color: var(--dim); font-size: 15px; }
+      h3 { font-size: 15px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--dim); margin: 40px 0 8px; }
+      .pro { color: var(--dim); }
+      a { color: var(--accent); }
+      footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--border); color: var(--dim); font-size: 14px; }
+      footer a { margin-right: 16px; }
+      @media (max-width: 480px) {
+        h1 { font-size: 28px; }
+        header img { width: 68px; height: 68px; border-radius: 15px; }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <img src="icon.png" alt="" />
+        <div>
+          <h1>NebuLogger</h1>
+          <p class="tag">A logbook and night planner for smart telescopes</p>
+        </div>
+      </header>
+
+      <p class="lead">
+        NebuLogger keeps track of every night you spend on a target and tells you when to go out next.
+        Built for ZWO Seestar, DWARFLAB, Vaonis Vespera, Celestron Origin, Unistellar and any other telescope.
+      </p>
+
+      <div class="grid">
+        <div class="card">
+          <h2>Every night adds up</h2>
+          <p>Import your stacked images and each target becomes a project with its nights and total time logged.</p>
+        </div>
+        <div class="card">
+          <h2>Know when to go out</h2>
+          <p>Good nights checks the cloud forecast, the moon and how high each target gets from your site.</p>
+        </div>
+        <div class="card">
+          <h2>A catalog that knows your scope</h2>
+          <p>Over 3,000 deep-sky objects, with which ones fit in one frame of your telescope.</p>
+        </div>
+        <div class="card">
+          <h2>Know when to stop</h2>
+          <p>Each project has a goal, so you can see what's nearly done and what needs more time.</p>
+        </div>
+      </div>
+
+      <h3>NebuLogger Pro</h3>
+      <p class="pro">
+        Every project planned, good-night alerts, your own horizon, AI stack checks and night plans, and sync across
+        your iPhone and iPad. A monthly subscription through the App Store.
+      </p>
+
+      <h3>Support</h3>
+      <p class="pro">
+        Questions, problems or ideas: <a href="mailto:trav-dev@outlook.com">trav-dev@outlook.com</a>
+      </p>
+
+      <footer>
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use</a>
+        <p>&copy; 2026 Gottsch Digital LLC. NebuLogger is not affiliated with ZWO, DWARFLAB, Vaonis, Celestron or Unistellar; product names are trademarks of their owners.</p>
+      </footer>
+    </main>
+  </body>
+</html>
