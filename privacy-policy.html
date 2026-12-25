@@ -33,7 +33,7 @@
   <body>
     <p><a href="./">&larr; NebuLogger</a></p>
     <h1>NebuLogger Privacy Policy</h1>
-    <p class="updated">Last updated: 21 December 2026</p>
+    <p class="updated">Last updated: 24 December 2026</p>
 
     <p>
       NebuLogger is an iPhone and iPad app made by Gottsch Digital LLC ("we"). This page explains what the app
@@ -48,9 +48,13 @@
         a place) and to our server if you turn on Pro sync.
       </li>
       <li>
-        The app makes an anonymous account (a random ID) on our server the first time you open it. We receive nothing
-        else unless you use an optional feature: AI, Pro sync, or a purchase.
+        The app makes an anonymous account (a random ID) on our server the first time you open it.
       </li>
+      <li>
+        The app counts a few anonymous events, such as "a project was created", so we can see which features are used.
+        They never include your targets, places, notes or images.
+      </li>
+      <li>We receive nothing else unless you use an optional feature: AI, Pro sync, or a purchase.</li>
       <li>We don't sell data, show ads or track you across apps.</li>
     </ul>
 
@@ -75,6 +79,33 @@
     <p>
       If you choose <strong>Sign in with Apple</strong>, Apple gives us a stable ID for you and, if you allow it, an
       email address (often a private relay address). We use these only to sign you in on your other devices.
+    </p>
+
+    <h2>Anonymous usage counts</h2>
+    <p>From version 1.0.23, the app counts four things, to help us see which features are used:</p>
+    <ul>
+      <li>the app was opened</li>
+      <li>a project was created</li>
+      <li>a session was logged</li>
+      <li>a recommendation of what to capture was viewed</li>
+    </ul>
+    <p>
+      Each count is sent with the time, how many (for example, three sessions in one import), the app's version and
+      two random IDs: one for this installation of the app and one for this time the app is running. It never includes
+      names, targets, locations, notes, images, your email address or your account ID, and we don't connect the counts
+      to your account or to you.
+    </p>
+    <p>
+      The counts go to TelemetryDeck GmbH in Germany, which processes them for us. Like any internet request, sending
+      them shows its server your IP address, your device's language setting and the iOS components in use.
+      TelemetryDeck says it doesn't store IP addresses, stores data in the European Union and scrambles the
+      installation ID again before saving it. We don't use the counts for advertising or to track you across other
+      companies' apps or websites.
+    </p>
+    <p>
+      Deleting the app also deletes the installation ID from your device (a device backup may still hold a copy).
+      Because the counts aren't linked to you, we can't tell which ones came from you, so we can't look up or delete
+      them individually.
     </p>
 
     <h2>AI features (optional)</h2>
@@ -108,12 +139,19 @@
     <ul>
       <li>Supabase (database and server functions): accounts, AI requests, sync</li>
       <li>Anthropic (Claude): AI stack checks and night plans</li>
+      <li>TelemetryDeck GmbH (Germany): anonymous usage counts</li>
       <li>Apple: Sign in with Apple, App Store purchases, Apple Weather, Apple Maps (place search)</li>
     </ul>
 
     <h2>How long we keep it</h2>
     <p>
-      Account data, synced data, saved AI answers and daily AI request counts are kept until you delete your account.
+      Account data and synced data are kept until you delete your account. Saved AI answers and daily AI request
+      counts are deleted after 90 days, or with your account. An anonymous account with no subscription and nothing
+      synced is deleted after 30 days without use; your projects stay on your device.
+    </p>
+    <p>
+      Anonymous usage counts are kept by TelemetryDeck for as long as we use them to understand how the app is used.
+      They aren't linked to an account, so deleting your account doesn't remove them.
     </p>
 
     <h2>Deleting your data</h2>
@@ -124,7 +162,8 @@
     </p>
     <p>
       Without signing in, deleting the app removes everything on your device; the anonymous account has nothing
-      linked to you. You can also email us to ask for any data to be deleted.
+      linked to you. You can also email us to ask for any data to be deleted, except the anonymous usage counts, which
+      we can't match to a person.
     </p>
 
     <h2>Children</h2>
